@@ -1,0 +1,2 @@
+# SmartFileOrganizer 는 Python 표준 라이브러리만 사용합니다.
+# 별도로 설치할 외부 패키지가 없습니다.
